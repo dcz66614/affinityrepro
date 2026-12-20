@@ -1,0 +1,1 @@
+HTTP 200 on http://127.0.0.1:8765/ (2026-12-20); index references only local static assets (see streamlit_smoke.log); product source network scan clean (tests/test_e2e.py::test_no_network_calls_in_source).

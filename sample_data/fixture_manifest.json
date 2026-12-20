@@ -1,0 +1,218 @@
+{
+  "base_seed": 20261129,
+  "fixtures": {
+    "SYN-A-balanced": {
+      "description": "10 targets x 30 pairs, rho=0.6",
+      "name": "SYN-A-balanced",
+      "params": {
+        "pairs_per_target": 30,
+        "rho": 0.6,
+        "targets": 10
+      },
+      "per_target_n": {
+        "SYN_T01": 30,
+        "SYN_T02": 30,
+        "SYN_T03": 30,
+        "SYN_T04": 30,
+        "SYN_T05": 30,
+        "SYN_T06": 30,
+        "SYN_T07": 30,
+        "SYN_T08": 30,
+        "SYN_T09": 30,
+        "SYN_T10": 30
+      },
+      "rows": 300,
+      "seed": 20261129,
+      "sha256": "a9d77af3290efc576d8d5a6fb3bc8eab46e213bf9b932e5518e18058b38311b1",
+      "synthetic": true
+    },
+    "SYN-B-unbalanced": {
+      "description": "12 targets, n=5..200",
+      "name": "SYN-B-unbalanced",
+      "params": {
+        "rhos": [
+          0.593095,
+          0.393691,
+          0.489046,
+          0.202963,
+          0.461735,
+          0.477007,
+          0.504308,
+          0.608965,
+          0.682316,
+          0.747223,
+          0.740677,
+          0.5599
+        ],
+        "target_ns": [
+          5,
+          8,
+          12,
+          17,
+          25,
+          40,
+          60,
+          90,
+          123,
+          150,
+          180,
+          200
+        ]
+      },
+      "per_target_n": {
+        "SYN_U01": 5,
+        "SYN_U02": 8,
+        "SYN_U03": 12,
+        "SYN_U04": 17,
+        "SYN_U05": 25,
+        "SYN_U06": 40,
+        "SYN_U07": 60,
+        "SYN_U08": 90,
+        "SYN_U09": 123,
+        "SYN_U10": 150,
+        "SYN_U11": 180,
+        "SYN_U12": 200
+      },
+      "rows": 910,
+      "seed": 20261130,
+      "sha256": "e53b9fc5c4bb3de49c40c4e97d1d8cc1ce11c4196ef74e34de68b147e77a5316",
+      "synthetic": true
+    },
+    "SYN-B2-two-target-17-123": {
+      "description": "n=17 rho=0.44; n=123 rho=0.59 (population)",
+      "name": "SYN-B2-two-target-17-123",
+      "params": {
+        "rhos": [
+          0.44,
+          0.59
+        ],
+        "target_ns": [
+          17,
+          123
+        ]
+      },
+      "per_target_n": {
+        "SYN_T123": 123,
+        "SYN_T17": 17
+      },
+      "rows": 140,
+      "seed": 20261131,
+      "sha256": "536305e99ed16c8ab2711b168afac4b7c1c673323e169fc0fa5628ad3721859d",
+      "synthetic": true
+    },
+    "SYN-C-between-target-shift": {
+      "description": "within rho=0.05, shifted target means",
+      "name": "SYN-C-between-target-shift",
+      "params": {
+        "pairs_per_target": 40,
+        "rho": 0.05,
+        "shifts": [
+          -3.0,
+          -1.5,
+          0.0,
+          1.5,
+          3.0,
+          4.5
+        ]
+      },
+      "per_target_n": {
+        "SYN_S01": 40,
+        "SYN_S02": 40,
+        "SYN_S03": 40,
+        "SYN_S04": 40,
+        "SYN_S05": 40,
+        "SYN_S06": 40
+      },
+      "rows": 240,
+      "seed": 20261132,
+      "sha256": "0150a0a444c7f10806f5b417f85567963d3ec9b8de8a90c360e41675a10eeffc",
+      "synthetic": true
+    },
+    "SYN-D-label-transform": {
+      "description": "label IC50 uM, prediction log10(IC50 uM)+noise",
+      "name": "SYN-D-label-transform",
+      "params": {
+        "noise_sd": 0.15,
+        "pairs_per_target": 40,
+        "targets": 4
+      },
+      "per_target_n": {
+        "SYN_D01": 40,
+        "SYN_D02": 40,
+        "SYN_D03": 40,
+        "SYN_D04": 40
+      },
+      "rows": 160,
+      "seed": 20261133,
+      "sha256": "73f3901cd1da197493527d2a5de98db72a222d3c2eab7cdf99b0ef198058988b",
+      "synthetic": true
+    },
+    "SYN-E-mw-correction": {
+      "description": "prediction = label + 0.004*(MW-400) + noise",
+      "name": "SYN-E-mw-correction",
+      "params": {
+        "mw_coef": 0.004,
+        "pairs_per_target": 50,
+        "targets": 5
+      },
+      "per_target_n": {
+        "SYN_E01": 50,
+        "SYN_E02": 50,
+        "SYN_E03": 50,
+        "SYN_E04": 50,
+        "SYN_E05": 50
+      },
+      "rows": 250,
+      "seed": 20261134,
+      "sha256": "cf3e83c12accf839dda0ea4761cb690c11e48a4899dc49b7722afaf5cdbc3f97",
+      "synthetic": true
+    },
+    "SYN-F-missing-duplicate": {
+      "description": "planted defects: duplicate key, missing label, inf prediction, constant target, label conflict, non-positive label",
+      "name": "SYN-F-missing-duplicate",
+      "params": {
+        "defects": [
+          "DUPLICATE_KEY",
+          "MISSING_VALUE",
+          "NON_FINITE",
+          "CONSTANT_TARGET",
+          "LABEL_CONFLICT",
+          "NON_POSITIVE_LABEL"
+        ]
+      },
+      "per_target_n": {
+        "SYN_F01": 14,
+        "SYN_F02": 11,
+        "SYN_F03": 8
+      },
+      "rows": 33,
+      "seed": 20261135,
+      "sha256": "0d18de979e54208390b28811bab5a14a8f7c1df3c6d89d8a2ed5f46d838379bc",
+      "synthetic": true
+    },
+    "SYN-G-paired-model": {
+      "description": "6x40 shared pairs, A rho=0.7 B rho=0.5, 5 A-only + 3 B-only",
+      "name": "SYN-G-paired-model",
+      "params": {
+        "a_only": 5,
+        "b_only": 3,
+        "rho_a": 0.7,
+        "rho_b": 0.5,
+        "shared_pairs": 240
+      },
+      "per_target_n": {
+        "SYN_G01": 88,
+        "SYN_G02": 80,
+        "SYN_G03": 80,
+        "SYN_G04": 80,
+        "SYN_G05": 80,
+        "SYN_G06": 80
+      },
+      "rows": 488,
+      "seed": 20261136,
+      "sha256": "9f4eba32be9f4699aae5ee3f086a66066f210d230b97eef2898770a110293187",
+      "synthetic": true
+    }
+  },
+  "synthetic": true
+}

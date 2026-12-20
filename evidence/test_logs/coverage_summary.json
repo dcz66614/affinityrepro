@@ -1,0 +1,18 @@
+{
+  "bootstrap_seed": 20261129,
+  "coverage": {
+    "macro_r": 0.966,
+    "n_weighted_r": 0.934,
+    "pooled_pearson": 0.942
+  },
+  "covered_counts": {
+    "macro_r": 483,
+    "n_weighted_r": 467,
+    "pooled_pearson": 471
+  },
+  "macro_mean_width": 0.10971364391705006,
+  "macro_unreliable": 0,
+  "n_sims": 500,
+  "resamples": 1000,
+  "true_rho": 0.55
+}
